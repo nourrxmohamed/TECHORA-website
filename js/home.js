@@ -45,7 +45,7 @@ function home(){
  <ul class="sidelist eyebrow"><li>Arduino</li><li>Raspberry Pi</li><li>Sensors</li><li>Motors</li></ul>
  </div></section>
  <div class="marq" aria-hidden="true"><div class="mt">${Object.values(STORES).map(x=>`<span>${x.n}</span>`).join("").repeat(8)}</div></div>
- <section class="sec"><div class="wrap tgrid"><div><p class="eyebrow">Why TECHORA</p><h2 class="big">Stop calling shops. Check stock here.</h2><p class="lead sm">Search a part once and see which Egyptian stores have it, so you don’t have to open ten tabs or make ten calls.</p><a class="pill" href="browse.html">Browse parts <span aria-hidden="true">↗</span></a></div>
+ <section class="sec"><div class="wrap tgrid"><div><p class="eyebrow">Why TECHORA</p><h2 class="big">Stop calling shops. Check stock here.</h2><p class="lead sm">Search a part once and see which Egyptian stores have it, so you don’t have to open ten tabs or make ten calls.</p><a class="pill" href="browse.html">Browse parts </a></div>
  <div class="stack">${stack()}</div>
  <ul class="calls"><li><i></i><div><b class="eyebrow">Stock status</b><span>In stock, few left or out of stock.</span></div></li><li><i></i><div><b class="eyebrow">Every store</b><span>One part, every Egyptian shop.</span></div></li><li><i></i><div><b class="eyebrow">${nc} categories</b><span>From resistors to 3D printers.</span></div></li></ul></div></section>
  <section class="sec"><div class="wrap"><p class="eyebrow">Popular parts</p><div class="lgrid">${feat.map(p=>{const b=best(p);return `<a class="lcard" href="product.html?id=${p.id}"><b>${p.n}</b><span class="small">${p.c}</span>${art(p)}${live(p).length?`<span class="avail">● ${fmt(best(p)[1])} at Makers</span>`:`<span class="small">Check price in stores</span>`}</a>`}).join("")}<div class="panel">Small modules. Bigger possibilities.</div></div></div></section>
@@ -54,7 +54,7 @@ function home(){
  <div class="tiles">${g[4].map(c=>`<button class="tile" data-cat="${c[0]}"><b>${c[0]}</b><span class="small">${c[2]}</span><span class="n">${cnt(c[0])} products</span></button>`).join("")}</div></section>`).join("")}</div></section>
  <section class="sec"><div class="wrap"><p class="eyebrow">Easy to find</p><h2 class="big">Parts with listed prices.</h2><br><div class="grid">${hot.map(card).join("")}</div></div></section>
  <section class="sec"><div class="wrap"><p class="eyebrow">How it works</p><h2 class="big">From search to shopping.</h2><br><div class="steps"><div class="step"><i>01</i><b>Search</b><span>Type the part you need.</span></div><div class="step"><i>02</i><b>See who has it</b><span>Every store’s stock at a glance.</span></div><div class="step"><i>03</i><b>Pick a store</b><span>Choose by stock and price.</span></div><div class="step"><i>04</i><b>Open the store</b><span>Go to its page and order.</span></div></div></div></section>
- <section class="cta"><div class="horizon"></div>${dots}<p class="eyebrow">A more capable workbench</p><a class="pill" href="browse.html">Start browsing <span aria-hidden="true">↗</span></a></section>`}
+ <section class="cta"><div class="horizon"></div>${dots}<p class="eyebrow">A more capable workbench</p><a class="pill" href="browse.html">Start browsing </a></section>`}
 
 // show the page
 app.innerHTML = home();

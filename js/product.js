@@ -10,7 +10,7 @@ function product(id){
    <td class="st">${esc(STORES[o.code]?.n||o.code)}${o.price===cheapest?` <span class="best-tag">LOWEST PRICE</span>`:""}</td>
    <td class="${ST[o.status]?.[1]||""}">${ST[o.status]?.[0]||"Not confirmed"}</td>
    <td><strong>${fmt(o.price)}</strong></td>
-   <td><a class="pill sm" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">View offer ↗</a></td>
+   <td><a class="pill sm" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">View offer</a></td>
  </tr>`).join("");
  const comparedCodes=new Set(offers.map(o=>o.code));
  const otherStores=Object.entries(STORES).filter(([code])=>SEARCH[code]&&!comparedCodes.has(code));
@@ -25,7 +25,7 @@ function product(id){
  `<p>No verified retailer prices are currently recorded for this product. Use the store search links below to check current listings.</p>`}
  <h3>Check this product at other stores</h3>
  <p class="small">These links search each retailer for this product. They are not confirmed offers and do not imply stock availability.</p>
- <div class="chips">${otherStores.map(([k,x])=>`<a class="chip" href="${esc(SEARCH[k]+encodeURIComponent(p.n))}" target="_blank" rel="noopener noreferrer">${esc(x.n)} · Search ↗</a>`).join("")}</div>
+ <div class="chips">${otherStores.map(([k,x])=>`<a class="chip" href="${esc(SEARCH[k]+encodeURIComponent(p.n))}" target="_blank" rel="noopener noreferrer">${esc(x.n)} · Search</a>`).join("")}</div>
  </section>`;
 }
 app.innerHTML=product(new URLSearchParams(location.search).get("id"));

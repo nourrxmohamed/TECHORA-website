@@ -6,5 +6,5 @@ function about(){
 app.innerHTML = about();
 document.getElementById("send").onclick = () => {
   const text = document.getElementById("msg").value.trim();
-  document.getElementById("ok").textContent = text ? "Thanks. Your suggestion was noted in this demo, but it is not sent anywhere yet." : "Write a suggestion first.";
+  document.getElementById("ok").textContent = text ? "Thank you for your suggestion !" : "Write a suggestion first.";
 };
