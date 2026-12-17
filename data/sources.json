@@ -1,0 +1,47 @@
+[
+  {
+    "source_id": "borda",
+    "name": "Borda",
+    "url": "https://walkthru.earth/borda/",
+    "scope": "electronic components",
+    "role": "candidate public catalogue source",
+    "license": "Website states CC BY 4.0; confirm exact data and attribution before importing",
+    "imported": false
+  },
+  {
+    "source_id": "electronics-egypt",
+    "name": "ElectronicsEgypt",
+    "url": "https://electronicsegypt.com/",
+    "scope": "Arduino, sensors, Raspberry Pi, electronic components",
+    "role": "discovery/reference source",
+    "license": "No reusable bulk-data licence confirmed here; do not bulk-copy without permission",
+    "imported": false
+  },
+  {
+    "source_id": "compuparts",
+    "name": "CompuParts",
+    "url": "https://www.compuparts.cc/",
+    "scope": "Egyptian PC hardware",
+    "role": "discovery/reference source",
+    "license": "Terms need review; not bulk-imported",
+    "imported": false
+  },
+  {
+    "source_id": "qarenly",
+    "name": "Qarenly (formerly EG-PC)",
+    "url": "https://qarenly.com/en/eg-pc",
+    "scope": "Egyptian PC hardware and broader categories",
+    "role": "discovery/reference source",
+    "license": "Terms need review; not bulk-imported",
+    "imported": false
+  },
+  {
+    "source_id": "techora-seed",
+    "name": "TECHORA curated starter catalogue",
+    "url": "https://github.com/nourrxmohamed/TECHORA",
+    "scope": "components, boards, sensors, PC and maker categories",
+    "role": "starter product master list",
+    "license": "Original project seed; prices are not populated unless a separately recorded offer exists",
+    "imported": true
+  }
+]
